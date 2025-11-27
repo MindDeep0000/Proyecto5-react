@@ -1,0 +1,14 @@
+build: proy-react(local)---> construir(poner formato): /DIST
+deploy: despliegue (publicacion del proyecto)
+
+PASOS:
+- crear el proyecto
+- crear un repositorio local: git init , git add . 
+- crear un repostorio remoto (github)
+            * proyecto
+- instalar una nueva utilidad : npm install gh-pages 
+______________________________________________________
+- en el vite.config -> nombre del repositorio remoto
+- archivo json -> URL publicacion
+                * scripts: predeploy(build), deploy(publicacion)
+- guardar los cambios
